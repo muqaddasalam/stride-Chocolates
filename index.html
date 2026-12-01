@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Stride: Plant Protein Bars</title>
+<meta name="description" content="Seven bold flavours of plant protein bar. Pressed, not baked.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Mono:wght@400;500&family=Inter:wght@500;600;800&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="ld">STRIDE</div><script>setTimeout(()=>{var l=document.getElementById("ld");if(l.textContent.length<20)l.classList.add("off")},12000)</script>
+<canvas id="gl"></canvas>
+<nav><span class="brand">STRIDE</span><div class="pill"><a href="#flavors" class="on">Flavors</a><a href="#inside">Inside</a><a href="#shop">Shop</a><a href="#range">Range</a></div><span class="cart" id="cart">BASKET 0</span></nav>
+<section id="flavors"><div class="reveal"></div><div class="rings"></div><div id="arc"></div>
+<button id="next" aria-label="Next flavour">→</button><h1 id="title" aria-live="polite"></h1><div id="count" class="disp">02</div><div id="facts" aria-live="polite"></div>
+<button id="auto" aria-pressed="true"><b>❚❚</b>AUTOPLAY</button></section>
+<section id="inside"><div class="pin"><div class="num disp" id="num">01</div><div id="inBar"></div></div></section>
+<div id="inFront"><div id="head" class="disp"></div><div id="cap"></div></div>
+<section id="shop"><h2 class="disp">Grab<br>A bag</h2><p>Seven bold flavours. 20g plant protein, no added sugar, gluten free. Contains tree nuts. Pick your favourite (or try them all).</p><div class="cards" id="cards"></div></section>
+<section id="range"><h2 class="disp">Build your<br><span>3</span> pack &amp;<br>save $1.49</h2><div class="glow" id="glow"></div><div class="slots" id="slots"></div><div class="th" id="th"></div><button id="buy" disabled>Pick 3 more<small>$7.48</small></button></section>
+<footer><span class="brand">STRIDE</span><p>Plant protein bars, pressed not baked. 20g protein per bar. No added sugar. Gluten free.</p><p>Allergen information: all flavours contain tree nuts.</p><small>© 2026 Stride</small></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="images.js"></script>
+<script src="script.js"></script></body></html>
